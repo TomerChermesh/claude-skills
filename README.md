@@ -63,11 +63,11 @@ scripts/
   build-zips.sh                      dist/<skill>.zip for every skill
 .github/workflows/
   validate.yml                       every PR: claude plugin validate, checks, build
-  release.yml                        every v* tag: GitHub Release with every ZIP
+  release.yml                        every push to main: GitHub Release with every ZIP
 ```
 
 - **Validated on every PR** with `claude plugin validate`, plus consistency checks that the CLI doesn't do.
-- **Releases are automatic.** Pushing a `v*` tag publishes one ZIP per skill. The asset names never change, so `releases/latest/download/<skill>.zip` links always point to the newest version.
+- **Releases are automatic.** Every push to main publishes a new release (next patch version) with one ZIP per skill; push a `v*` tag to pick the version yourself. The asset names never change, so `releases/latest/download/<skill>.zip` links always point to the newest version.
 - **Safe by design.** Every skill here asks before doing anything destructive or irreversible.
 
 <details>
@@ -78,7 +78,7 @@ scripts/
 3. Add `plugins/<name>/README.md`, plus a card in `scripts/render_assets.py` if you want one.
 4. Add an entry to `.claude-plugin/marketplace.json` and a row to the table above.
 5. Run `python3 scripts/check.py && claude plugin validate .` and open a PR.
-6. After merging, tag a release: `git tag v1.1.0 && git push origin v1.1.0`.
+6. Merge to main: a release is published automatically.
 
 When you change an existing skill, bump its `version` in `plugin.json` so marketplace users get the update.
 
