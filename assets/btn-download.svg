@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="52" viewBox="0 0 230 52" role="img" aria-label="Download ZIP">
+<rect x="0.5" y="0.5" width="229" height="51" rx="10" fill="#020617" stroke="rgba(148,163,184,0.6)"/>
+<path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" fill="#e5e7eb" transform="translate(40.4 15.0) scale(0.9167)"/>
+<text x="74.4" y="32.0" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#e5e7eb">Download ZIP</text>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "name": "tomer-skills",
+  "description": "Claude skills by Tomer Chermesh",
+  "owner": {
+    "name": "Tomer Chermesh",
+    "url": "https://github.com/TomerChermesh"
+  },
+  "plugins": [
+    {
+      "name": "mail-polish",
+      "source": "./plugins/mail-polish",
+      "description": "Clean and organize your mailbox: rescue real mail from spam, file the inbox into a tidy folder tree, audit folders, and generate importable filters.",
+      "category": "productivity",
+      "keywords": ["email", "gmail", "outlook", "inbox", "organization", "filters"]
+    }
+  ]
+}

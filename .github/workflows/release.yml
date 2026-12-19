@@ -1,0 +1,36 @@
+name: Release
+
+# Push a tag like v1.2.0 (or run manually with a tag) to publish a GitHub Release
+# with one ZIP per skill. Stable asset names keep these links working forever:
+#   https://github.com/TomerChermesh/claude-skills/releases/latest/download/<skill>.zip
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Tag to release (e.g. v1.0.0). Created from main if it doesn't exist.
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Consistency checks
+        run: python3 scripts/check.py
+      - name: Build ZIPs
+        run: bash scripts/build-zips.sh
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.inputs.tag || github.ref_name }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/*.zip --clobber
+          else
+            gh release create "$TAG" dist/*.zip --target "$GITHUB_SHA" --title "$TAG" --generate-notes
+          fi

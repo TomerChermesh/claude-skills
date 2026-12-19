@@ -1,0 +1,13 @@
+{
+  "name": "mail-polish",
+  "version": "1.0.0",
+  "description": "Clean and organize your mailbox: rescue real mail from spam, file the inbox into a tidy folder tree, audit folders, and generate importable filters.",
+  "author": {
+    "name": "Tomer Chermesh",
+    "url": "https://github.com/TomerChermesh"
+  },
+  "homepage": "https://github.com/TomerChermesh/claude-skills/tree/main/plugins/mail-polish",
+  "repository": "https://github.com/TomerChermesh/claude-skills",
+  "license": "MIT",
+  "keywords": ["email", "gmail", "outlook", "inbox", "organization", "filters"]
+}
