@@ -18,7 +18,7 @@
 <rect x="48" y="48" width="64" height="64" rx="14" fill="rgba(15,23,42,0.55)" stroke="rgba(148,163,184,0.35)"/>
 <text x="80" y="92" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" font-size="34">📬</text>
 <text x="132" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#e5e7eb">Mail Polish</text>
-<text x="133" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#9ca3af">mail-polish · v1.0.0</text>
+<text x="133" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#9ca3af">mail-polish · v1.0.1</text>
 <text x="48" y="156" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#cbd5e1">Turns a messy mailbox into a clean one: rescues real mail from spam,</text>
 <text x="48" y="182" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#cbd5e1">files the inbox into a tidy folder tree and generates importable filters.</text>
 <rect x="48" y="208" width="115" height="32" rx="16" fill="none" stroke="rgba(148,163,184,0.4)"/>
