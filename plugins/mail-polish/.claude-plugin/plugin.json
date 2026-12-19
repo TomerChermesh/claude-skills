@@ -8,6 +8,6 @@
   },
   "homepage": "https://github.com/TomerChermesh/claude-skills/tree/main/plugins/mail-polish",
   "repository": "https://github.com/TomerChermesh/claude-skills",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "keywords": ["email", "gmail", "outlook", "inbox", "organization", "filters"]
 }

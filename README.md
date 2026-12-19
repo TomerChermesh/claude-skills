@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/TomerChermesh/claude-skills/releases/latest"><img src="https://img.shields.io/github/v/release/TomerChermesh/claude-skills?style=flat-square&color=2563eb&labelColor=020617&label=release" alt="Latest release"></a>
   <a href="https://github.com/TomerChermesh/claude-skills/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/TomerChermesh/claude-skills/validate.yml?branch=main&style=flat-square&labelColor=020617&label=validate" alt="Validate"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2563eb?style=flat-square&labelColor=020617" alt="MIT license"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-All_rights_reserved-2563eb?style=flat-square&labelColor=020617" alt="License: all rights reserved"></a>
   <a href="https://tomerchermesh.com/#claude-skills"><img src="https://img.shields.io/badge/site-tomerchermesh.com-2563eb?style=flat-square&labelColor=020617" alt="tomerchermesh.com"></a>
 </p>
 
@@ -83,5 +83,9 @@ scripts/
 When you change an existing skill, bump its `version` in `plugin.json` so marketplace users get the update.
 
 </details>
+
+## License
+
+© 2026 Tomer Chermesh. All rights reserved. You're welcome to install and use these skills for free, for yourself or inside your own company. Copying, republishing, reselling or listing them on any other marketplace is not allowed without written permission. See [LICENSE](LICENSE).
 
 <p align="center"><sub>Made by <a href="https://tomerchermesh.com">Tomer Chermesh</a> · <a href="https://github.com/TomerChermesh">GitHub</a> · <a href="https://www.linkedin.com/in/tomerchermesh">LinkedIn</a></sub></p>
