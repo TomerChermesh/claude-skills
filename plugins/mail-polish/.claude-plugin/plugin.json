@@ -1,6 +1,6 @@
 {
   "name": "mail-polish",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Clean and organize your mailbox: rescue real mail from spam, file the inbox into a tidy folder tree, audit folders, and generate importable filters.",
   "author": {
     "name": "Tomer Chermesh",

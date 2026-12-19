@@ -5,6 +5,8 @@ description: Clean and organize any user's mailbox: rescue real mail from spam, 
 
 # mail-polish
 
+<!-- © 2026 Tomer Chermesh. All rights reserved. Free to use; no copying, reselling or republishing. See LICENSE. -->
+
 A full mailbox tidy-up that works for anyone, given access to their mailbox (a Gmail / Outlook / other mail connector, or their webmail open in a browser). Reply to the user in their own language throughout.
 
 ## Golden rules
