@@ -90,7 +90,7 @@ card = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{CW}" height="{CH}" vie
  f'<rect width="{CW}" height="{CH}" rx="20" fill="url(#bg)"/>',
  f'<rect x="20" y="20" width="{CW-40}" height="{CH-40}" rx="16" fill="#020617" stroke="rgba(148,163,184,0.5)"/>',
  f'<rect x="48" y="48" width="64" height="64" rx="14" fill="rgba(15,23,42,0.55)" stroke="rgba(148,163,184,0.35)"/>',
- icon('mail', 80, 80, 34, '#60a5fa'),
+ f'<text x="80" y="92" text-anchor="middle" font-family="\'Apple Color Emoji\', \'Segoe UI Emoji\', \'Noto Color Emoji\', sans-serif" font-size="34">📬</text>',  # same emoji as the site card
  f'<text x="132" y="78" font-family="{FONT}" font-size="28" font-weight="700" fill="#e5e7eb">Mail Polish</text>',
  f'<text x="133" y="104" font-family="{MONO}" font-size="16" fill="#9ca3af">mail-polish · v1.0.0</text>',
  f'<text x="48" y="156" font-family="{FONT}" font-size="19" fill="#cbd5e1">Turns a messy mailbox into a clean one: rescues real mail from spam,</text>',

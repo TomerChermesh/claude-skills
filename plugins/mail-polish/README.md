@@ -8,8 +8,6 @@
   <a href="https://github.com/TomerChermesh/claude-skills/releases/latest/download/mail-polish.zip"><img src="../../assets/btn-download.svg" alt="Download ZIP" height="44"></a>
 </p>
 
-<p align="center"><b>English</b> · <a href="#עברית">עברית</a></p>
-
 Turn a messy mailbox into a clean one: real mail rescued from spam, an inbox that holds only what needs you, a tidy folder tree, and filters that keep it that way.
 
 Install ID: `mail-polish@tomer-skills`
@@ -20,11 +18,7 @@ Install ID: `mail-polish@tomer-skills`
   <img src="../../assets/mail-polish-before-after.svg" alt="Before: 2,417 inbox messages, real mail in spam, vague folders. After: 6 inbox messages, a clean folder tree, junk in trash, filters ready." width="100%">
 </p>
 
----
-
-## English
-
-### What it does
+## What it does
 
 | Step | What happens |
 | :- | :- |
@@ -36,7 +30,7 @@ Install ID: `mail-polish@tomer-skills`
 
 A full run does all five steps. If a full run happened in the last ~30 days, it does a quick run (spam, inbox and filters only).
 
-### Safety
+## Safety
 
 - **Nothing is deleted without your yes.** You see what will be trashed, grouped by sender with counts, before anything moves.
 - **Trash only, never permanent delete.** Everything is recoverable for about 30 days.
@@ -44,46 +38,10 @@ A full run does all five steps. If a full run happened in the last ~30 days, it 
 - **Uncertain items stay in the inbox** and are listed as open questions instead of being guessed.
 - Filters never auto-archive mail that may need action (tax authority, government, bank alerts).
 
-### Requirements
+## Requirements
 
 Access to your mailbox: a Gmail or Outlook connector in Claude, or your webmail open in a browser Claude can use.
 
-### Usage
+## Usage
 
 Ask Claude something like *"clean up my inbox"* or *"organize my Gmail"*.
-
----
-
-<div dir="rtl">
-
-## עברית
-
-### מה הסקיל עושה
-
-| שלב | מה קורה |
-| :- | :- |
-| **1. הצלה מספאם** | מוצא בספאם מיילים אמיתיים (בנקים, גופים ממשלתיים, אנשים שהתכתבת איתם, קבלות אמיתיות) ומחזיר אותם אחרי אישור שלך. |
-| **2. מיון האינבוקס** | מסווג כל שרשור: צריך טיפול (נשאר), לתיוק בתיקייה, זבל, או לא בטוח (נשאר). |
-| **3. מבנה תיקיות** | בונה עץ תיקיות מסודר לפי מה שיש בפועל בתיבה שלך. מיילים נמצאים רק בתיקיות הקצה, אין תיקיות ריקות ואין "שונות" או "כללי". |
-| **4. ביקורת תיקיות** | מוצא מיילים שתויקו במקום הלא נכון, תיקיות כפולות ("Payrolls" מול "Payslips") וזבל שהצטבר. |
-| **5. פילטרים** | כותב פילטר לכל שולח שחוזר על עצמו. ב-Gmail מקבלים קובץ `mailFilters.xml` שאפשר לייבא; ב-Outlook מקבלים טבלת כללים עם הוראות. |
-
-ריצה מלאה עוברת על כל חמשת השלבים. אם הייתה ריצה מלאה ב-30 הימים האחרונים בערך, מתבצעת ריצה מהירה (ספאם, אינבוקס ופילטרים בלבד).
-
-### בטיחות
-
-- **שום דבר לא נמחק בלי אישור שלך.** לפני שמשהו זז, מוצג לך מה יעבור לפח, מקובץ לפי שולח ועם כמויות.
-- **רק לפח, אף פעם לא מחיקה לצמיתות.** אפשר לשחזר הכל במשך כ-30 יום.
-- **מיילים חשובים נשמרים:** קבלות, חשבוניות, חוזים, מס, רפואה, גופים ממשלתיים, תלושי שכר, כרטיסים ומיילים אישיים.
-- **מיילים שאין ודאות לגביהם נשארים באינבוקס** ומופיעים ברשימת שאלות פתוחות במקום ניחוש.
-- הפילטרים אף פעם לא מעבירים לארכיון באופן אוטומטי מיילים שעשויים לדרוש טיפול (רשות המסים, גופים ממשלתיים, התראות מהבנק).
-
-### דרישות
-
-גישה לתיבת המייל: חיבור (connector) של Gmail או Outlook ב-Claude, או תיבת הדואר פתוחה בדפדפן ש-Claude יכול להשתמש בו.
-
-### שימוש
-
-מבקשים מ-Claude משהו כמו *"תסדר לי את תיבת המייל"* או *"תארגן לי את ה-Gmail"*.
-
-</div>
