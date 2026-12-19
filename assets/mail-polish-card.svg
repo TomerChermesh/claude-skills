@@ -16,7 +16,7 @@
 <rect width="860" height="300" rx="20" fill="url(#bg)"/>
 <rect x="20" y="20" width="820" height="260" rx="16" fill="#020617" stroke="rgba(148,163,184,0.5)"/>
 <rect x="48" y="48" width="64" height="64" rx="14" fill="rgba(15,23,42,0.55)" stroke="rgba(148,163,184,0.35)"/>
-<path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="#60a5fa" transform="translate(63.0 63.0) scale(1.4167)"/>
+<text x="80" y="92" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" font-size="34">📬</text>
 <text x="132" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#e5e7eb">Mail Polish</text>
 <text x="133" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#9ca3af">mail-polish · v1.0.0</text>
 <text x="48" y="156" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#cbd5e1">Turns a messy mailbox into a clean one: rescues real mail from spam,</text>

@@ -9,10 +9,6 @@
   <a href="https://tomerchermesh.com/#claude-skills"><img src="https://img.shields.io/badge/site-tomerchermesh.com-2563eb?style=flat-square&labelColor=020617" alt="tomerchermesh.com"></a>
 </p>
 
-<p align="center">
-  <b>English</b> · <a href="#עברית">עברית</a>
-</p>
-
 Skills I build and use with Claude, packaged as a **plugin marketplace**. Add it once and you get every skill here, plus updates when I ship them. You can also download any single skill as a ZIP.
 
 ## Skills
@@ -60,7 +56,7 @@ Download a skill from the [latest release](https://github.com/TomerChermesh/clau
 plugins/<name>/
   .claude-plugin/plugin.json         name, version, description
   skills/<name>/SKILL.md             the skill (+ any files it uses)
-  README.md                          what it does, before/after, EN + HE
+  README.md                          what it does, before/after
 assets/                              README artwork (scripts/render_assets.py)
 scripts/
   check.py                           names, versions and frontmatter agree
@@ -87,54 +83,5 @@ scripts/
 When you change an existing skill, bump its `version` in `plugin.json` so marketplace users get the update.
 
 </details>
-
----
-
-<div dir="rtl">
-
-## עברית
-
-סקילים שאני בונה ומשתמש בהם עם Claude, ארוזים כ-**plugin marketplace**. מוסיפים את המרקטפלייס פעם אחת ומקבלים את כל הסקילים שכאן, וגם כל עדכון שאני מוציא. אפשר גם להוריד כל סקיל בנפרד כקובץ ZIP.
-
-### סקילים
-
-| סקיל | מה הוא עושה |
-| :- | :- |
-| [**mail-polish**](plugins/mail-polish) | מציל מיילים אמיתיים מהספאם, מתייק את האינבוקס לעץ תיקיות מסודר, עובר על התיקיות הקיימות וכותב פילטרים שאפשר לייבא. לא מוחק כלום בלי לשאול. |
-
-### התקנה
-
-**אפשרות 1: הוספת המרקטפלייס (מומלץ).** מקבלים את כל הסקילים ואת כל העדכונים העתידיים.
-
-**באפליקציית Claude:** פותחים **Plugins ← Add marketplace**, מדביקים את הכתובת שלמטה ומתקינים מהרשימה את הסקילים שרוצים.
-
-</div>
-
-```text
-TomerChermesh/claude-skills
-```
-
-<div dir="rtl">
-
-**ב-Claude Code:**
-
-</div>
-
-```text
-/plugin marketplace add TomerChermesh/claude-skills
-/plugin install mail-polish@tomer-skills
-```
-
-<div dir="rtl">
-
-**אפשרות 2: הורדת ZIP.** מורידים סקיל מה-[Release האחרון](https://github.com/TomerChermesh/claude-skills/releases/latest) (או בכפתור **Download ZIP** למעלה) ומעלים אותו ב-Claude במקום שבו מוסיפים סקילים. בכל ZIP יש תיקייה אחת עם קובץ ה-`SKILL.md` של הסקיל.
-
-### איך זה בנוי
-
-- **כל PR עובר בדיקה** עם `claude plugin validate`, וגם בדיקות התאמה שה-CLI לא עושה.
-- **ה-Releases יוצאים אוטומטית.** כל תגית `v*` מפרסמת ZIP לכל סקיל. שמות הקבצים קבועים, כך שקישורי `releases/latest/download/<skill>.zip` מפנים תמיד לגרסה האחרונה.
-- **בטיחות מובנית.** כל סקיל כאן שואל לפני כל פעולה הרסנית או בלתי הפיכה.
-
-</div>
 
 <p align="center"><sub>Made by <a href="https://tomerchermesh.com">Tomer Chermesh</a> · <a href="https://github.com/TomerChermesh">GitHub</a> · <a href="https://www.linkedin.com/in/tomerchermesh">LinkedIn</a></sub></p>
