@@ -1,7 +1,7 @@
 {
   "name": "mail-polish",
-  "version": "1.0.1",
-  "description": "Clean and organize your mailbox: rescue real mail from spam, file the inbox into a tidy folder tree, audit folders, and generate importable filters.",
+  "version": "1.1.0",
+  "description": "Clean and organize your mailbox: rescue real mail from spam, file the inbox into a tidy folder tree, offer unsubscribes from marketing, audit folders and the archive, and generate importable filters.",
   "author": {
     "name": "Tomer Chermesh",
     "url": "https://github.com/TomerChermesh"

@@ -84,6 +84,8 @@ button('btn-install.svg', 'Install via marketplace', 'ext', True)
 button('btn-download.svg', 'Download ZIP', 'dl', False)
 
 # ---------- mail-polish card ----------
+import json as _json
+MP_VERSION = _json.loads((OUT.parent/'plugins/mail-polish/.claude-plugin/plugin.json').read_text())['version']
 CW, CH = 860, 300
 card = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{CW}" height="{CH}" viewBox="0 0 {CW} {CH}" role="img" aria-label="mail-polish skill card">',
  f'<defs>{BG_DEFS}</defs>',
@@ -92,17 +94,17 @@ card = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{CW}" height="{CH}" vie
  f'<rect x="48" y="48" width="64" height="64" rx="14" fill="rgba(15,23,42,0.55)" stroke="rgba(148,163,184,0.35)"/>',
  f'<text x="80" y="92" text-anchor="middle" font-family="\'Apple Color Emoji\', \'Segoe UI Emoji\', \'Noto Color Emoji\', sans-serif" font-size="34">📬</text>',  # same emoji as the site card
  f'<text x="132" y="78" font-family="{FONT}" font-size="28" font-weight="700" fill="#e5e7eb">Mail Polish</text>',
- f'<text x="133" y="104" font-family="{MONO}" font-size="16" fill="#9ca3af">mail-polish · v1.0.1</text>',
+ f'<text x="133" y="104" font-family="{MONO}" font-size="16" fill="#9ca3af">mail-polish · v{MP_VERSION}</text>',
  f'<text x="48" y="156" font-family="{FONT}" font-size="19" fill="#cbd5e1">Turns a messy mailbox into a clean one: rescues real mail from spam,</text>',
- f'<text x="48" y="182" font-family="{FONT}" font-size="19" fill="#cbd5e1">files the inbox into a tidy folder tree and generates importable filters.</text>']
+ f'<text x="48" y="182" font-family="{FONT}" font-size="19" fill="#cbd5e1">files the inbox into a tidy folder tree, offers unsubscribes and writes filters.</text>']
 x = 48
-for label in ['Spam rescue','Inbox triage','Folder tree','Folder audit','Gmail filters']:
+for label in ['Spam rescue','Inbox triage','Unsubscribe','Folder tree','Folder audit','Filters']:
     w = len(label)*7.9 + 28
     card += [f'<rect x="{x}" y="208" width="{w:.0f}" height="32" rx="16" fill="none" stroke="rgba(148,163,184,0.4)"/>',
              f'<text x="{x+14}" y="229" font-family="{FONT}" font-size="15" fill="#cbd5e1">{label}</text>']
     x += w + 10
 card += [icon('shield', 58, 262, 16, '#4ade80'),
- f'<text x="74" y="267" font-family="{FONT}" font-size="14" fill="#9ca3af">Never deletes without asking. Trash only, recoverable for 30 days.</text>', '</svg>']
+ f'<text x="74" y="267" font-family="{FONT}" font-size="14" fill="#9ca3af">Never deletes or unsubscribes without asking. Trash only, recoverable for 30 days.</text>', '</svg>']
 (OUT/'mail-polish-card.svg').write_text('\n'.join(card))
 
 # ---------- mail-polish before / after ----------

@@ -9,7 +9,7 @@
     {
       "name": "mail-polish",
       "source": "./plugins/mail-polish",
-      "description": "Clean and organize your mailbox: rescue real mail from spam, file the inbox into a tidy folder tree, audit folders, and generate importable filters.",
+      "description": "Clean and organize your mailbox: rescue real mail from spam, file the inbox into a tidy folder tree, offer unsubscribes from marketing, audit folders and the archive, and generate importable filters.",
       "category": "productivity",
       "keywords": ["email", "gmail", "outlook", "inbox", "organization", "filters"]
     }

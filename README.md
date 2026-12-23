@@ -24,7 +24,7 @@ Skills I build and use with Claude, packaged as a **plugin marketplace**. Add it
 
 | Skill | What it does | Version |
 | :- | :- | :-: |
-| [**mail-polish**](plugins/mail-polish) | Rescues real mail from spam, files the inbox into a tidy folder tree, audits existing folders and writes importable filters. Never deletes anything without asking. | `1.0.1` |
+| [**mail-polish**](plugins/mail-polish) | Rescues real mail from spam, files the inbox into a tidy folder tree, offers unsubscribes from marketing, audits folders and the archive, and writes importable filters. Never deletes or unsubscribes without asking. | `1.1.0` |
 
 ## Install
 
