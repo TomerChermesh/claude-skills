@@ -18,19 +18,21 @@
 <rect x="48" y="48" width="64" height="64" rx="14" fill="rgba(15,23,42,0.55)" stroke="rgba(148,163,184,0.35)"/>
 <text x="80" y="92" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" font-size="34">📬</text>
 <text x="132" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#e5e7eb">Mail Polish</text>
-<text x="133" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#9ca3af">mail-polish · v1.0.1</text>
+<text x="133" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#9ca3af">mail-polish · v1.1.0</text>
 <text x="48" y="156" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#cbd5e1">Turns a messy mailbox into a clean one: rescues real mail from spam,</text>
-<text x="48" y="182" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#cbd5e1">files the inbox into a tidy folder tree and generates importable filters.</text>
+<text x="48" y="182" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#cbd5e1">files the inbox into a tidy folder tree, offers unsubscribes and writes filters.</text>
 <rect x="48" y="208" width="115" height="32" rx="16" fill="none" stroke="rgba(148,163,184,0.4)"/>
 <text x="62" y="229" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">Spam rescue</text>
 <rect x="172.9" y="208" width="123" height="32" rx="16" fill="none" stroke="rgba(148,163,184,0.4)"/>
 <text x="186.9" y="229" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">Inbox triage</text>
 <rect x="305.70000000000005" y="208" width="115" height="32" rx="16" fill="none" stroke="rgba(148,163,184,0.4)"/>
-<text x="319.70000000000005" y="229" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">Folder tree</text>
-<rect x="430.6" y="208" width="123" height="32" rx="16" fill="none" stroke="rgba(148,163,184,0.4)"/>
-<text x="444.6" y="229" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">Folder audit</text>
-<rect x="563.4000000000001" y="208" width="131" height="32" rx="16" fill="none" stroke="rgba(148,163,184,0.4)"/>
-<text x="577.4000000000001" y="229" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">Gmail filters</text>
+<text x="319.70000000000005" y="229" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">Unsubscribe</text>
+<rect x="430.6" y="208" width="115" height="32" rx="16" fill="none" stroke="rgba(148,163,184,0.4)"/>
+<text x="444.6" y="229" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">Folder tree</text>
+<rect x="555.5" y="208" width="123" height="32" rx="16" fill="none" stroke="rgba(148,163,184,0.4)"/>
+<text x="569.5" y="229" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">Folder audit</text>
+<rect x="688.3" y="208" width="83" height="32" rx="16" fill="none" stroke="rgba(148,163,184,0.4)"/>
+<text x="702.3" y="229" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">Filters</text>
 <path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z" fill="#4ade80" transform="translate(50.0 254.0) scale(0.6667)"/>
-<text x="74" y="267" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9ca3af">Never deletes without asking. Trash only, recoverable for 30 days.</text>
+<text x="74" y="267" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9ca3af">Never deletes or unsubscribes without asking. Trash only, recoverable for 30 days.</text>
 </svg>
