@@ -193,7 +193,7 @@ SKILL_CARDS = [  # slug, title, emoji (same as the site card), description lines
      'Proposes wording changes before touching your copy.'),
     ('lockdown', 'Lockdown', '🔒',
      ['Finds security holes and license traps, sorts them by effort and urgency,', 'and fixes them in a loop.'],
-     ['Dependencies', 'Secrets', 'Injection & XSS', 'Auth', 'Headers', 'Licenses'],
+     ['Library CVEs', 'Secrets', 'Injection & XSS', 'Auth', 'Headers', 'Licenses'],
      'Never prints secrets in full. Breaking changes wait for your yes.'),
 ]
 for args in SKILL_CARDS:

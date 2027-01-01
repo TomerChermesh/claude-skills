@@ -22,7 +22,7 @@ In Claude Code:
 
 | Step | What happens |
 | :- | :- |
-| **1. Scan** | Dependencies, secrets, injection and XSS, auth and database rules, web config and headers, infrastructure, and licenses of dependencies, icons, fonts and images. |
+| **1. Scan** | Known vulnerabilities in the libraries you already use (including indirect, copied-in and CDN-loaded ones, and versions past end of life), secrets, injection and XSS, auth and database rules, web config and headers, infrastructure, and licenses of dependencies, icons, fonts and images. |
 | **2. Classify** | Every finding gets urgent or not and easy or hard. |
 | **3. Report** | Four groups: easy + urgent, easy + not urgent, hard + urgent, hard + not urgent, each finding with a location, the risk and the fix. |
 | **4. You pick** | Asks which groups to fix, easy + urgent first. |

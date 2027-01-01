@@ -36,7 +36,7 @@ In Claude Code:
 
 ## Requirements
 
-A web app in any stack, in any RTL language (Hebrew, Arabic, Persian, Urdu) plus a left-to-right one.
+A web app in any stack, in Hebrew or another right-to-left language, plus a left-to-right one.
 
 ## Usage
 
