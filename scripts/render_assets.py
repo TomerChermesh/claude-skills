@@ -26,6 +26,17 @@ def icon(name, cx, cy, size, fill='#cbd5e1'):
     s = size/24
     return f'<path d="{I[name]}" fill="{fill}" transform="translate({cx-size/2:.1f} {cy-size/2:.1f}) scale({s:.4f})"/>'
 
+# Each skill's accent colour: the emoji sits on a soft glow of it, so dark emoji stay visible on the dark cards.
+ACCENT = {'mail-polish': '#60a5fa', 'crawl-me-maybe': '#a78bfa', 'appsolutely': '#38bdf8',
+          'ship-happens': '#f97316', 'mirror-mirror': '#34d399', 'lockdown': '#facc15'}
+def accent_def(slug):
+    c = ACCENT[slug]
+    return (f'<radialGradient id="tile-{slug}" cx="50%" cy="45%" r="65%">'
+            f'<stop offset="0" stop-color="{c}" stop-opacity="0.4"/><stop offset="0.55" stop-color="{c}" stop-opacity="0.13"/>'
+            f'<stop offset="1" stop-color="#020617"/></radialGradient>')
+def accent_tile(slug, x, y, size=64, rx=14):
+    return f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="{rx}" fill="url(#tile-{slug})" stroke="{ACCENT[slug]}" stroke-opacity="0.67"/>'
+
 BG_DEFS = '''
   <radialGradient id="bg" cx="50%" cy="0%" r="110%">
     <stop offset="0" stop-color="#1f2933"/><stop offset="0.55" stop-color="#05070b"/><stop offset="1" stop-color="#020308"/>
@@ -44,9 +55,9 @@ BG_DEFS = '''
 # ---------- Banner ----------
 W, H = 1280, 440
 cx, cy, R = 980, 220, 150
-bubbles = ['📬','🕷️','📱','🚀','🌐','🔒']  # one per skill, same emoji as its card
+bubbles = [('mail-polish','📬'),('crawl-me-maybe','🕷️'),('appsolutely','📱'),('ship-happens','🚀'),('mirror-mirror','🌐'),('lockdown','🔒')]  # one per skill, same emoji as its card
 parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Claude Skills by Tomer Chermesh">',
- f'<defs>{BG_DEFS}</defs>',
+ f'<defs>{BG_DEFS}{"".join(accent_def(k) for k, _ in bubbles)}</defs>',
  f'<rect width="{W}" height="{H}" rx="24" fill="url(#bg)"/>',
  f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="24" fill="none" stroke="rgba(148,163,184,0.25)"/>',
  f'<circle cx="{cx}" cy="{cy}" r="{R}" fill="none" stroke="rgba(37,99,235,0.18)" stroke-dasharray="3 7"/>',
@@ -55,10 +66,10 @@ parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" view
  f'<circle cx="{cx}" cy="{cy}" r="58" fill="url(#ring)"/>',
  f'<circle cx="{cx}" cy="{cy}" r="52" fill="url(#core)"/>',
  icon('ext', cx, cy, 48, '#e5e7eb')]
-for i, name in enumerate(bubbles):
+for i, (slug, name) in enumerate(bubbles):
     a = 2*math.pi*i/len(bubbles) - math.pi/2
     x, y = cx + R*math.cos(a), cy + R*math.sin(a)
-    parts += [f'<circle cx="{x:.1f}" cy="{y:.1f}" r="34" fill="#020617" stroke="rgba(37,99,235,0.7)"/>',
+    parts += [f'<circle cx="{x:.1f}" cy="{y:.1f}" r="34" fill="url(#tile-{slug})" stroke="{ACCENT[slug]}" stroke-opacity="0.75"/>',
               f'<text x="{x:.1f}" y="{y+10:.1f}" text-anchor="middle" font-family="{EMOJI_FONT}" font-size="28">{name}</text>']
 parts += [
  f'<text x="80" y="150" font-family="{FONT}" font-size="20" fill="#60a5fa" letter-spacing="3" font-weight="600">PLUGIN MARKETPLACE</text>',
@@ -90,10 +101,10 @@ import json as _json
 MP_VERSION = _json.loads((OUT.parent/'plugins/mail-polish/.claude-plugin/plugin.json').read_text())['version']
 CW, CH = 860, 300
 card = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{CW}" height="{CH}" viewBox="0 0 {CW} {CH}" role="img" aria-label="mail-polish skill card">',
- f'<defs>{BG_DEFS}</defs>',
+ f'<defs>{BG_DEFS}{accent_def("mail-polish")}</defs>',
  f'<rect width="{CW}" height="{CH}" rx="20" fill="url(#bg)"/>',
  f'<rect x="20" y="20" width="{CW-40}" height="{CH-40}" rx="16" fill="#020617" stroke="rgba(148,163,184,0.5)"/>',
- f'<rect x="48" y="48" width="64" height="64" rx="14" fill="rgba(15,23,42,0.55)" stroke="rgba(148,163,184,0.35)"/>',
+ accent_tile('mail-polish', 48, 48),
  f'<text x="80" y="92" text-anchor="middle" font-family="\'Apple Color Emoji\', \'Segoe UI Emoji\', \'Noto Color Emoji\', sans-serif" font-size="34">📬</text>',  # same emoji as the site card
  f'<text x="132" y="78" font-family="{FONT}" font-size="28" font-weight="700" fill="#e5e7eb">Mail Polish</text>',
  f'<text x="133" y="104" font-family="{MONO}" font-size="16" fill="#9ca3af">mail-polish · v{MP_VERSION}</text>',
@@ -155,10 +166,10 @@ ba += [f'<circle cx="500" cy="261" r="22" fill="#020617" stroke="rgba(96,165,250
 def skill_card(slug, title, emoji, lines, chips, footer):
     version = _json.loads((OUT.parent/f'plugins/{slug}/.claude-plugin/plugin.json').read_text())['version']
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{CW}" height="{CH}" viewBox="0 0 {CW} {CH}" role="img" aria-label="{slug} skill card">',
-     f'<defs>{BG_DEFS}</defs>',
+     f'<defs>{BG_DEFS}{accent_def(slug)}</defs>',
      f'<rect width="{CW}" height="{CH}" rx="20" fill="url(#bg)"/>',
      f'<rect x="20" y="20" width="{CW-40}" height="{CH-40}" rx="16" fill="#020617" stroke="rgba(148,163,184,0.5)"/>',
-     f'<rect x="48" y="48" width="64" height="64" rx="14" fill="rgba(15,23,42,0.55)" stroke="rgba(148,163,184,0.35)"/>',
+     accent_tile(slug, 48, 48),
      f'<text x="80" y="92" text-anchor="middle" font-family="{EMOJI_FONT}" font-size="34">{emoji}</text>',
      f'<text x="132" y="78" font-family="{FONT}" font-size="28" font-weight="700" fill="#e5e7eb">{title}</text>',
      f'<text x="133" y="104" font-family="{MONO}" font-size="16" fill="#9ca3af">{slug} · v{version}</text>']
@@ -193,7 +204,7 @@ SKILL_CARDS = [  # slug, title, emoji (same as the site card), description lines
      'Proposes wording changes before touching your copy.'),
     ('lockdown', 'Lockdown', '🔒',
      ['Finds security holes and license traps, sorts them by effort and urgency,', 'and fixes them in a loop.'],
-     ['Dependencies', 'Secrets', 'Injection & XSS', 'Auth', 'Headers', 'Licenses'],
+     ['Library CVEs', 'Secrets', 'Injection & XSS', 'Auth', 'Headers', 'Licenses'],
      'Never prints secrets in full. Breaking changes wait for your yes.'),
 ]
 for args in SKILL_CARDS:

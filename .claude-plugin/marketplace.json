@@ -65,13 +65,12 @@
     {
       "name": "mirror-mirror",
       "source": "./plugins/mirror-mirror",
-      "description": "Make your web app work properly in Hebrew, Arabic or another right-to-left language next to English: direction, logical CSS, which icons flip, mixed text with numbers and URLs, number and date formatting, fonts, plurals and gendered wording, a language switcher, and SEO per language.",
+      "description": "Make your web app work properly in Hebrew or another right-to-left language next to English: direction, logical CSS, which icons flip, mixed text with numbers and URLs, number and date formatting, fonts, plurals and gendered wording, a language switcher, and SEO per language.",
       "category": "development",
       "keywords": [
         "rtl",
         "i18n",
         "hebrew",
-        "arabic",
         "localization",
         "bidi"
       ]

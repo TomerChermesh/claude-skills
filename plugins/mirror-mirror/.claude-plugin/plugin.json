@@ -1,7 +1,7 @@
 {
   "name": "mirror-mirror",
-  "version": "1.0.0",
-  "description": "Make your web app work properly in Hebrew, Arabic or another right-to-left language next to English: direction, logical CSS, which icons flip, mixed text with numbers and URLs, number and date formatting, fonts, plurals and gendered wording, a language switcher, and SEO per language.",
+  "version": "1.0.1",
+  "description": "Make your web app work properly in Hebrew or another right-to-left language next to English: direction, logical CSS, which icons flip, mixed text with numbers and URLs, number and date formatting, fonts, plurals and gendered wording, a language switcher, and SEO per language.",
   "author": {
     "name": "Tomer Chermesh",
     "url": "https://github.com/TomerChermesh"
@@ -13,7 +13,6 @@
     "rtl",
     "i18n",
     "hebrew",
-    "arabic",
     "localization",
     "bidi"
   ]

@@ -50,7 +50,7 @@ Skills I build and use with Claude, packaged as a **plugin marketplace**. Add it
 </p>
 
 <p align="center">
-  <a href="plugins/mirror-mirror"><img src="assets/mirror-mirror-card.svg" alt="Mirror Mirror: makes an app native in Hebrew, Arabic and English" width="760"></a>
+  <a href="plugins/mirror-mirror"><img src="assets/mirror-mirror-card.svg" alt="Mirror Mirror: makes an app native in Hebrew and English" width="760"></a>
 </p>
 <p align="center">
   <a href="#install"><img src="assets/btn-install.svg" alt="Install via marketplace" height="44"></a>
@@ -73,8 +73,8 @@ Skills I build and use with Claude, packaged as a **plugin marketplace**. Add it
 | [**crawl-me-maybe**](plugins/crawl-me-maybe) | SEO and link previews: titles, descriptions, canonical URLs, Open Graph and X cards with a share image, JSON-LD, robots.txt, sitemaps, per-page tags for single-page apps, and Search Console setup. | `1.0.0` |
 | [**appsolutely**](plugins/appsolutely) | Makes a web app feel native on phones: installable on iPhone and Android, a bottom tab bar, less scrolling, touch targets, safe areas, keyboard behavior, light and dark themes. | `1.0.0` |
 | [**ship-happens**](plugins/ship-happens) | Pre-launch checklist: privacy policy, account deletion, terms, security headers, 404 and error pages, feedback, sign-in verification, monitoring, backups and CI. Gives a verdict and fixes what you pick. | `1.0.0` |
-| [**mirror-mirror**](plugins/mirror-mirror) | Right-to-left languages next to English: direction, logical CSS, which icons flip, mixed text, Intl formatting, fonts, plurals and gendered wording, a language switcher and SEO per language. | `1.0.0` |
-| [**lockdown**](plugins/lockdown) | Security and license scan sorted into four groups by effort and urgency, then fixes the groups you pick and re-scans in a loop. Never prints secrets in full. | `1.0.0` |
+| [**mirror-mirror**](plugins/mirror-mirror) | Hebrew and other right-to-left languages next to English: direction, logical CSS, which icons flip, mixed text, Intl formatting, fonts, plurals and gendered wording, a language switcher and SEO per language. | `1.0.1` |
+| [**lockdown**](plugins/lockdown) | Security and license scan, including known vulnerabilities in the libraries you already use, sorted into four groups by effort and urgency, then fixes the groups you pick and re-scans in a loop. Never prints secrets in full. | `1.0.1` |
 
 ## Install
 

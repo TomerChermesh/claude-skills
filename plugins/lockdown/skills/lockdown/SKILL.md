@@ -1,6 +1,6 @@
 ---
 name: lockdown
-description: Scan a project for security vulnerabilities and risky licenses, sort every finding into four groups by effort and urgency (easy and urgent, easy and not urgent, hard and urgent, hard and not urgent), ask which groups to fix, then fix and re-scan in a loop until nothing is left or the user stops. Covers vulnerable dependencies, leaked secrets, injection and XSS, auth and access control, security headers and web config, infrastructure config, and licenses of dependencies, icon sets, fonts and images. Use when the user asks for a security check, a vulnerability scan, an audit, or whether their project is safe.
+description: Scan a project for security vulnerabilities and risky licenses, sort every finding into four groups by effort and urgency (easy and urgent, easy and not urgent, hard and urgent, hard and not urgent), ask which groups to fix, then fix and re-scan in a loop until nothing is left or the user stops. Covers known vulnerabilities in the libraries the project already uses (including transitive, vendored and CDN-loaded ones, and versions past end of life), leaked secrets, injection and XSS, auth and access control, security headers and web config, infrastructure config, and licenses of dependencies, icon sets, fonts and images. Use when the user asks for a security check, a vulnerability scan, an audit, or whether their project is safe.
 ---
 
 # lockdown
@@ -21,9 +21,14 @@ Finds security problems and license traps in a codebase, sorts them so the user 
 
 Read the code yourself and run every tool that applies. If a tool is missing, note it and continue.
 
-**Dependencies**
-- `npm audit --json`, `pnpm audit`, `yarn npm audit`, `pip-audit`, `cargo audit`, `govulncheck`, `bundle audit`, `composer audit` - whichever match the lockfiles present.
-- Check whether a vulnerable package is actually used in production code or only in development tooling.
+**Known vulnerabilities in the libraries you already use**
+- Run the audit for every lockfile present: `npm audit --json`, `pnpm audit`, `yarn npm audit`, `pip-audit`, `cargo audit`, `govulncheck`, `bundle audit`, `composer audit`. This covers transitive dependencies too, not only the ones listed in the manifest.
+- In a monorepo, audit every package folder, including backend, frontend, workers and scripts.
+- If no audit tool is available, look up each installed version (from the lockfile, not the manifest's version range) in the OSV database (osv.dev) or the GitHub Advisory Database.
+- Libraries outside the package manager: files copied into the repo (`vendor/`, `public/js/`, `static/`, minified `jquery-*.min.js` and similar) and `<script>` tags loading a pinned version from a CDN. Read the version from the file header or URL and check it the same way. CDN scripts without an `integrity` attribute are a finding too.
+- Versions past end of life: a framework, runtime or database version that no longer gets security fixes (for example an old Node.js, Python, React Native, Django or PostgreSQL line), even with no open advisory today.
+- Abandoned packages: no release in years, archived repository, or a deprecation notice in the registry, when they handle input, auth, crypto or parsing.
+- For every vulnerable library, check whether the vulnerable function is actually reached from production code, and whether a fixed version exists (and if it's a breaking upgrade).
 - No lockfile, or packages pulled from git URLs or unknown registries.
 
 **Secrets**

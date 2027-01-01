@@ -12,7 +12,7 @@
   <radialGradient id="core" cx="50%" cy="0%" r="100%">
     <stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#020617"/>
   </radialGradient>
-  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter></defs>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter><radialGradient id="tile-mail-polish" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#60a5fa" stop-opacity="0.4"/><stop offset="0.55" stop-color="#60a5fa" stop-opacity="0.13"/><stop offset="1" stop-color="#020617"/></radialGradient><radialGradient id="tile-crawl-me-maybe" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.4"/><stop offset="0.55" stop-color="#a78bfa" stop-opacity="0.13"/><stop offset="1" stop-color="#020617"/></radialGradient><radialGradient id="tile-appsolutely" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#38bdf8" stop-opacity="0.4"/><stop offset="0.55" stop-color="#38bdf8" stop-opacity="0.13"/><stop offset="1" stop-color="#020617"/></radialGradient><radialGradient id="tile-ship-happens" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#f97316" stop-opacity="0.4"/><stop offset="0.55" stop-color="#f97316" stop-opacity="0.13"/><stop offset="1" stop-color="#020617"/></radialGradient><radialGradient id="tile-mirror-mirror" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#34d399" stop-opacity="0.4"/><stop offset="0.55" stop-color="#34d399" stop-opacity="0.13"/><stop offset="1" stop-color="#020617"/></radialGradient><radialGradient id="tile-lockdown" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#facc15" stop-opacity="0.4"/><stop offset="0.55" stop-color="#facc15" stop-opacity="0.13"/><stop offset="1" stop-color="#020617"/></radialGradient></defs>
 <rect width="1280" height="440" rx="24" fill="url(#bg)"/>
 <rect x="0.5" y="0.5" width="1279" height="439" rx="24" fill="none" stroke="rgba(148,163,184,0.25)"/>
 <circle cx="980" cy="220" r="150" fill="none" stroke="rgba(37,99,235,0.18)" stroke-dasharray="3 7"/>
@@ -21,17 +21,17 @@
 <circle cx="980" cy="220" r="58" fill="url(#ring)"/>
 <circle cx="980" cy="220" r="52" fill="url(#core)"/>
 <path d="M20.5 11H19V7c0-1.1-.9-2-2-2h-4V3.5C13 2.12 11.88 1 10.5 1S8 2.12 8 3.5V5H4c-1.1 0-1.99.9-1.99 2v3.8H3.5c1.49 0 2.7 1.21 2.7 2.7s-1.21 2.7-2.7 2.7H2V20c0 1.1.9 2 2 2h3.8v-1.5c0-1.49 1.21-2.7 2.7-2.7 1.49 0 2.7 1.21 2.7 2.7V22H17c1.1 0 2-.9 2-2v-4h1.5c1.38 0 2.5-1.12 2.5-2.5S21.88 11 20.5 11z" fill="#e5e7eb" transform="translate(956.0 196.0) scale(2.0000)"/>
-<circle cx="980.0" cy="70.0" r="34" fill="#020617" stroke="rgba(37,99,235,0.7)"/>
+<circle cx="980.0" cy="70.0" r="34" fill="url(#tile-mail-polish)" stroke="#60a5fa" stroke-opacity="0.75"/>
 <text x="980.0" y="80.0" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" font-size="28">📬</text>
-<circle cx="1109.9" cy="145.0" r="34" fill="#020617" stroke="rgba(37,99,235,0.7)"/>
+<circle cx="1109.9" cy="145.0" r="34" fill="url(#tile-crawl-me-maybe)" stroke="#a78bfa" stroke-opacity="0.75"/>
 <text x="1109.9" y="155.0" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" font-size="28">🕷️</text>
-<circle cx="1109.9" cy="295.0" r="34" fill="#020617" stroke="rgba(37,99,235,0.7)"/>
+<circle cx="1109.9" cy="295.0" r="34" fill="url(#tile-appsolutely)" stroke="#38bdf8" stroke-opacity="0.75"/>
 <text x="1109.9" y="305.0" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" font-size="28">📱</text>
-<circle cx="980.0" cy="370.0" r="34" fill="#020617" stroke="rgba(37,99,235,0.7)"/>
+<circle cx="980.0" cy="370.0" r="34" fill="url(#tile-ship-happens)" stroke="#f97316" stroke-opacity="0.75"/>
 <text x="980.0" y="380.0" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" font-size="28">🚀</text>
-<circle cx="850.1" cy="295.0" r="34" fill="#020617" stroke="rgba(37,99,235,0.7)"/>
+<circle cx="850.1" cy="295.0" r="34" fill="url(#tile-mirror-mirror)" stroke="#34d399" stroke-opacity="0.75"/>
 <text x="850.1" y="305.0" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" font-size="28">🌐</text>
-<circle cx="850.1" cy="145.0" r="34" fill="#020617" stroke="rgba(37,99,235,0.7)"/>
+<circle cx="850.1" cy="145.0" r="34" fill="url(#tile-lockdown)" stroke="#facc15" stroke-opacity="0.75"/>
 <text x="850.1" y="155.0" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" font-size="28">🔒</text>
 <text x="80" y="150" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#60a5fa" letter-spacing="3" font-weight="600">PLUGIN MARKETPLACE</text>
 <text x="78" y="218" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#f1f5f9">Claude Skills</text>

@@ -1,6 +1,6 @@
 ---
 name: mirror-mirror
-description: Make a web app work properly in a right-to-left language (Hebrew, Arabic, Persian, Urdu) next to English or another left-to-right language. Audits and fixes direction, logical CSS, icons that should or shouldn't flip, mixed text with numbers, emails and URLs, number and date formatting, fonts, plurals and gendered wording, a language switcher, and SEO per language. Use when the user adds Hebrew or Arabic to an app, makes an app bilingual, or reports broken RTL layout.
+description: Make a web app work properly in Hebrew or another right-to-left language next to English or another left-to-right language. Audits and fixes direction, logical CSS, icons that should or shouldn't flip, mixed text with numbers, emails and URLs, number and date formatting, fonts, plurals and gendered wording, a language switcher, and SEO per language. Use when the user adds Hebrew or another RTL language to an app, makes an app bilingual, or reports broken RTL layout.
 ---
 
 # mirror-mirror

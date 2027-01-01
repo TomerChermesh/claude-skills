@@ -1,6 +1,6 @@
 {
   "name": "lockdown",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Scan a project for security vulnerabilities and risky licenses, sort findings by effort and urgency into four groups, then fix the groups you pick and re-scan in a loop until nothing is left.",
   "author": {
     "name": "Tomer Chermesh",
