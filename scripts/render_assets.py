@@ -7,6 +7,7 @@ Run: python3 scripts/render_assets.py
 import math, pathlib
 OUT = pathlib.Path(__file__).resolve().parent.parent / 'assets'
 FONT = "system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
+EMOJI_FONT = "'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif"
 MONO = "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
 I = {  # Material icons (Apache-2.0), 24x24 viewBox
  'ext': "M20.5 11H19V7c0-1.1-.9-2-2-2h-4V3.5C13 2.12 11.88 1 10.5 1S8 2.12 8 3.5V5H4c-1.1 0-1.99.9-1.99 2v3.8H3.5c1.49 0 2.7 1.21 2.7 2.7s-1.21 2.7-2.7 2.7H2V20c0 1.1.9 2 2 2h3.8v-1.5c0-1.49 1.21-2.7 2.7-2.7 1.49 0 2.7 1.21 2.7 2.7V22H17c1.1 0 2-.9 2-2v-4h1.5c1.38 0 2.5-1.12 2.5-2.5S21.88 11 20.5 11z",
@@ -43,7 +44,7 @@ BG_DEFS = '''
 # ---------- Banner ----------
 W, H = 1280, 440
 cx, cy, R = 980, 220, 150
-bubbles = ['mail','folder','filter','shield','inbox','spark']
+bubbles = ['📬','🕷️','📱','🚀','🌐','🔒']  # one per skill, same emoji as its card
 parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Claude Skills by Tomer Chermesh">',
  f'<defs>{BG_DEFS}</defs>',
  f'<rect width="{W}" height="{H}" rx="24" fill="url(#bg)"/>',
@@ -57,7 +58,8 @@ parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" view
 for i, name in enumerate(bubbles):
     a = 2*math.pi*i/len(bubbles) - math.pi/2
     x, y = cx + R*math.cos(a), cy + R*math.sin(a)
-    parts += [f'<circle cx="{x:.1f}" cy="{y:.1f}" r="34" fill="#020617" stroke="rgba(37,99,235,0.7)"/>', icon(name, x, y, 26)]
+    parts += [f'<circle cx="{x:.1f}" cy="{y:.1f}" r="34" fill="#020617" stroke="rgba(37,99,235,0.7)"/>',
+              f'<text x="{x:.1f}" y="{y+10:.1f}" text-anchor="middle" font-family="{EMOJI_FONT}" font-size="28">{name}</text>']
 parts += [
  f'<text x="80" y="150" font-family="{FONT}" font-size="20" fill="#60a5fa" letter-spacing="3" font-weight="600">PLUGIN MARKETPLACE</text>',
  f'<text x="78" y="218" font-family="{FONT}" font-size="64" font-weight="700" fill="#f1f5f9">Claude Skills</text>',
@@ -150,7 +152,6 @@ ba += [f'<circle cx="500" cy="261" r="22" fill="#020617" stroke="rgba(96,165,250
        f'<path d="M490 261h18m-7-7 7 7-7 7" stroke="#60a5fa" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>', '</svg>']
 (OUT/'mail-polish-before-after.svg').write_text('\n'.join(ba))
 # ---------- Cards for the other skills (same layout as the mail-polish card) ----------
-EMOJI_FONT = "'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif"
 def skill_card(slug, title, emoji, lines, chips, footer):
     version = _json.loads((OUT.parent/f'plugins/{slug}/.claude-plugin/plugin.json').read_text())['version']
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{CW}" height="{CH}" viewBox="0 0 {CW} {CH}" role="img" aria-label="{slug} skill card">',
