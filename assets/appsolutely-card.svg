@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" role="img" aria-label="appsolutely skill card">
+<defs>
+  <radialGradient id="bg" cx="50%" cy="0%" r="110%">
+    <stop offset="0" stop-color="#1f2933"/><stop offset="0.55" stop-color="#05070b"/><stop offset="1" stop-color="#020308"/>
+  </radialGradient>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+    <stop offset="0.55" stop-color="#3b82f6" stop-opacity="0.55"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="ring" cx="50%" cy="0%" r="100%">
+    <stop offset="0" stop-color="#2563eb" stop-opacity="0.9"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="core" cx="50%" cy="0%" r="100%">
+    <stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#020617"/>
+  </radialGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter></defs>
+<rect width="860" height="300" rx="20" fill="url(#bg)"/>
+<rect x="20" y="20" width="820" height="260" rx="16" fill="#020617" stroke="rgba(148,163,184,0.5)"/>
+<rect x="48" y="48" width="64" height="64" rx="14" fill="rgba(15,23,42,0.55)" stroke="rgba(148,163,184,0.35)"/>
+<text x="80" y="92" text-anchor="middle" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" font-size="34">📱</text>
+<text x="132" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#e5e7eb">Appsolutely</text>
+<text x="133" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#9ca3af">appsolutely · v1.0.0</text>
+<text x="48" y="156" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#cbd5e1">Turns a website that fits a phone into one that feels like an app on it:</text>
+<text x="48" y="182" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#cbd5e1">installable, thumb-friendly, and without endless scrolling.</text>
+<rect x="48" y="208" width="76" height="32" rx="16" fill="none" stroke="rgba(148,163,184,0.4)"/>
+<text x="62" y="229" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">Install</text>
+<rect x="133.5" y="208" width="82" height="32" rx="16" fill="none" stroke="rgba(148,163,184,0.4)"/>
+<text x="147.5" y="229" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">Tab bar</text>
+<rect x="226.0" y="208" width="128" height="32" rx="16" fill="none" stroke="rgba(148,163,184,0.4)"/>
+<text x="240.0" y="229" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">Less scrolling</text>
+<rect x="364.0" y="208" width="70" height="32" rx="16" fill="none" stroke="rgba(148,163,184,0.4)"/>
+<text x="378.0" y="229" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">Touch</text>
+<rect x="444.0" y="208" width="106" height="32" rx="16" fill="none" stroke="rgba(148,163,184,0.4)"/>
+<text x="458.0" y="229" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">Safe areas</text>
+<rect x="560.5" y="208" width="100" height="32" rx="16" fill="none" stroke="rgba(148,163,184,0.4)"/>
+<text x="574.5" y="229" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">Dark mode</text>
+<path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z" fill="#4ade80" transform="translate(50.0 254.0) scale(0.6667)"/>
+<text x="74" y="267" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9ca3af">Proposes options before changing navigation or redesigning a screen.</text>
+</svg>

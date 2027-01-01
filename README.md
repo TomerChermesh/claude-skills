@@ -22,9 +22,59 @@ Skills I build and use with Claude, packaged as a **plugin marketplace**. Add it
   <a href="https://github.com/TomerChermesh/claude-skills/releases/latest/download/mail-polish.zip"><img src="assets/btn-download.svg" alt="Download ZIP" height="44"></a>
 </p>
 
+<p align="center">
+  <a href="plugins/crawl-me-maybe"><img src="assets/crawl-me-maybe-card.svg" alt="Crawl Me Maybe: gets your site found and makes its links look great when shared" width="760"></a>
+</p>
+<p align="center">
+  <a href="#install"><img src="assets/btn-install.svg" alt="Install via marketplace" height="44"></a>
+  &nbsp;
+  <a href="https://github.com/TomerChermesh/claude-skills/releases/latest/download/crawl-me-maybe.zip"><img src="assets/btn-download.svg" alt="Download ZIP" height="44"></a>
+</p>
+
+<p align="center">
+  <a href="plugins/appsolutely"><img src="assets/appsolutely-card.svg" alt="Appsolutely: makes a web app feel like a native mobile app" width="760"></a>
+</p>
+<p align="center">
+  <a href="#install"><img src="assets/btn-install.svg" alt="Install via marketplace" height="44"></a>
+  &nbsp;
+  <a href="https://github.com/TomerChermesh/claude-skills/releases/latest/download/appsolutely.zip"><img src="assets/btn-download.svg" alt="Download ZIP" height="44"></a>
+</p>
+
+<p align="center">
+  <a href="plugins/ship-happens"><img src="assets/ship-happens-card.svg" alt="Ship Happens: the pre-launch checklist for web apps" width="760"></a>
+</p>
+<p align="center">
+  <a href="#install"><img src="assets/btn-install.svg" alt="Install via marketplace" height="44"></a>
+  &nbsp;
+  <a href="https://github.com/TomerChermesh/claude-skills/releases/latest/download/ship-happens.zip"><img src="assets/btn-download.svg" alt="Download ZIP" height="44"></a>
+</p>
+
+<p align="center">
+  <a href="plugins/mirror-mirror"><img src="assets/mirror-mirror-card.svg" alt="Mirror Mirror: makes an app native in Hebrew, Arabic and English" width="760"></a>
+</p>
+<p align="center">
+  <a href="#install"><img src="assets/btn-install.svg" alt="Install via marketplace" height="44"></a>
+  &nbsp;
+  <a href="https://github.com/TomerChermesh/claude-skills/releases/latest/download/mirror-mirror.zip"><img src="assets/btn-download.svg" alt="Download ZIP" height="44"></a>
+</p>
+
+<p align="center">
+  <a href="plugins/lockdown"><img src="assets/lockdown-card.svg" alt="Lockdown: finds and fixes security holes and license traps" width="760"></a>
+</p>
+<p align="center">
+  <a href="#install"><img src="assets/btn-install.svg" alt="Install via marketplace" height="44"></a>
+  &nbsp;
+  <a href="https://github.com/TomerChermesh/claude-skills/releases/latest/download/lockdown.zip"><img src="assets/btn-download.svg" alt="Download ZIP" height="44"></a>
+</p>
+
 | Skill | What it does | Version |
 | :- | :- | :-: |
 | [**mail-polish**](plugins/mail-polish) | Rescues real mail from spam, files the inbox into a tidy folder tree, offers unsubscribes from marketing, audits folders and the archive, and writes importable filters. Never deletes or unsubscribes without asking. | `1.1.0` |
+| [**crawl-me-maybe**](plugins/crawl-me-maybe) | SEO and link previews: titles, descriptions, canonical URLs, Open Graph and X cards with a share image, JSON-LD, robots.txt, sitemaps, per-page tags for single-page apps, and Search Console setup. | `1.0.0` |
+| [**appsolutely**](plugins/appsolutely) | Makes a web app feel native on phones: installable on iPhone and Android, a bottom tab bar, less scrolling, touch targets, safe areas, keyboard behavior, light and dark themes. | `1.0.0` |
+| [**ship-happens**](plugins/ship-happens) | Pre-launch checklist: privacy policy, account deletion, terms, security headers, 404 and error pages, feedback, sign-in verification, monitoring, backups and CI. Gives a verdict and fixes what you pick. | `1.0.0` |
+| [**mirror-mirror**](plugins/mirror-mirror) | Right-to-left languages next to English: direction, logical CSS, which icons flip, mixed text, Intl formatting, fonts, plurals and gendered wording, a language switcher and SEO per language. | `1.0.0` |
+| [**lockdown**](plugins/lockdown) | Security and license scan sorted into four groups by effort and urgency, then fixes the groups you pick and re-scans in a loop. Never prints secrets in full. | `1.0.0` |
 
 ## Install
 
@@ -43,6 +93,7 @@ TomerChermesh/claude-skills
 ```text
 /plugin marketplace add TomerChermesh/claude-skills
 /plugin install mail-polish@tomer-skills
+/plugin install crawl-me-maybe@tomer-skills
 ```
 
 ### Option 2: Download a ZIP

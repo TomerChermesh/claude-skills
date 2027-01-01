@@ -1,0 +1,20 @@
+{
+  "name": "ship-happens",
+  "version": "1.0.0",
+  "description": "Pre-launch checklist for web apps: privacy policy, account deletion, terms, cookie consent, security headers, real 404 and error pages, a feedback channel, Google sign-in verification, monitoring, backups, CI, accessibility and performance basics. Reports what's ready and fixes what you pick.",
+  "author": {
+    "name": "Tomer Chermesh",
+    "url": "https://github.com/TomerChermesh"
+  },
+  "homepage": "https://github.com/TomerChermesh/claude-skills/tree/main/plugins/ship-happens",
+  "repository": "https://github.com/TomerChermesh/claude-skills",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "launch",
+    "production",
+    "privacy-policy",
+    "checklist",
+    "security-headers",
+    "oauth"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "crawl-me-maybe",
+  "version": "1.0.0",
+  "description": "Make your site easy to find and good-looking when shared: titles, descriptions, canonical URLs, Open Graph and X cards with a share image, JSON-LD, robots.txt, sitemaps, per-page tags for single-page apps, and Search Console setup.",
+  "author": {
+    "name": "Tomer Chermesh",
+    "url": "https://github.com/TomerChermesh"
+  },
+  "homepage": "https://github.com/TomerChermesh/claude-skills/tree/main/plugins/crawl-me-maybe",
+  "repository": "https://github.com/TomerChermesh/claude-skills",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "seo",
+    "open-graph",
+    "link-preview",
+    "sitemap",
+    "structured-data",
+    "search-console"
+  ]
+}
