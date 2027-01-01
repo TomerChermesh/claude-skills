@@ -11,7 +11,84 @@
       "source": "./plugins/mail-polish",
       "description": "Clean and organize your mailbox: rescue real mail from spam, file the inbox into a tidy folder tree, offer unsubscribes from marketing, audit folders and the archive, and generate importable filters.",
       "category": "productivity",
-      "keywords": ["email", "gmail", "outlook", "inbox", "organization", "filters"]
+      "keywords": [
+        "email",
+        "gmail",
+        "outlook",
+        "inbox",
+        "organization",
+        "filters"
+      ]
+    },
+    {
+      "name": "crawl-me-maybe",
+      "source": "./plugins/crawl-me-maybe",
+      "description": "Make your site easy to find and good-looking when shared: titles, descriptions, canonical URLs, Open Graph and X cards with a share image, JSON-LD, robots.txt, sitemaps, per-page tags for single-page apps, and Search Console setup.",
+      "category": "development",
+      "keywords": [
+        "seo",
+        "open-graph",
+        "link-preview",
+        "sitemap",
+        "structured-data",
+        "search-console"
+      ]
+    },
+    {
+      "name": "appsolutely",
+      "source": "./plugins/appsolutely",
+      "description": "Make your web app feel like a native mobile app: installable on iPhone and Android, a bottom tab bar, screens that fit without scrolling, proper touch targets, safe areas and keyboard behavior, light and dark themes, and fixes for mobile Safari and Chrome quirks.",
+      "category": "development",
+      "keywords": [
+        "mobile",
+        "pwa",
+        "add-to-home-screen",
+        "responsive",
+        "ux",
+        "dark-mode"
+      ]
+    },
+    {
+      "name": "ship-happens",
+      "source": "./plugins/ship-happens",
+      "description": "Pre-launch checklist for web apps: privacy policy, account deletion, terms, cookie consent, security headers, real 404 and error pages, a feedback channel, Google sign-in verification, monitoring, backups, CI, accessibility and performance basics. Reports what's ready and fixes what you pick.",
+      "category": "development",
+      "keywords": [
+        "launch",
+        "production",
+        "privacy-policy",
+        "checklist",
+        "security-headers",
+        "oauth"
+      ]
+    },
+    {
+      "name": "mirror-mirror",
+      "source": "./plugins/mirror-mirror",
+      "description": "Make your web app work properly in Hebrew, Arabic or another right-to-left language next to English: direction, logical CSS, which icons flip, mixed text with numbers and URLs, number and date formatting, fonts, plurals and gendered wording, a language switcher, and SEO per language.",
+      "category": "development",
+      "keywords": [
+        "rtl",
+        "i18n",
+        "hebrew",
+        "arabic",
+        "localization",
+        "bidi"
+      ]
+    },
+    {
+      "name": "lockdown",
+      "source": "./plugins/lockdown",
+      "description": "Scan a project for security vulnerabilities and risky licenses, sort findings by effort and urgency into four groups, then fix the groups you pick and re-scan in a loop until nothing is left.",
+      "category": "security",
+      "keywords": [
+        "security",
+        "vulnerabilities",
+        "audit",
+        "secrets",
+        "licenses",
+        "dependencies"
+      ]
     }
   ]
 }

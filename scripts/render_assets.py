@@ -149,4 +149,52 @@ ba += panel(40, 'Before', 'messy', bad, before) + panel(520, 'After', 'polished'
 ba += [f'<circle cx="500" cy="261" r="22" fill="#020617" stroke="rgba(96,165,250,0.9)"/>',
        f'<path d="M490 261h18m-7-7 7 7-7 7" stroke="#60a5fa" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>', '</svg>']
 (OUT/'mail-polish-before-after.svg').write_text('\n'.join(ba))
+# ---------- Cards for the other skills (same layout as the mail-polish card) ----------
+EMOJI_FONT = "'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif"
+def skill_card(slug, title, emoji, lines, chips, footer):
+    version = _json.loads((OUT.parent/f'plugins/{slug}/.claude-plugin/plugin.json').read_text())['version']
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{CW}" height="{CH}" viewBox="0 0 {CW} {CH}" role="img" aria-label="{slug} skill card">',
+     f'<defs>{BG_DEFS}</defs>',
+     f'<rect width="{CW}" height="{CH}" rx="20" fill="url(#bg)"/>',
+     f'<rect x="20" y="20" width="{CW-40}" height="{CH-40}" rx="16" fill="#020617" stroke="rgba(148,163,184,0.5)"/>',
+     f'<rect x="48" y="48" width="64" height="64" rx="14" fill="rgba(15,23,42,0.55)" stroke="rgba(148,163,184,0.35)"/>',
+     f'<text x="80" y="92" text-anchor="middle" font-family="{EMOJI_FONT}" font-size="34">{emoji}</text>',
+     f'<text x="132" y="78" font-family="{FONT}" font-size="28" font-weight="700" fill="#e5e7eb">{title}</text>',
+     f'<text x="133" y="104" font-family="{MONO}" font-size="16" fill="#9ca3af">{slug} · v{version}</text>']
+    for i, line in enumerate(lines[:2]):
+        out.append(f'<text x="48" y="{156+26*i}" font-family="{FONT}" font-size="19" fill="#cbd5e1">{line.replace("&", "&amp;")}</text>')
+    x = 48
+    for label in chips:
+        w = sum(10 if c.isupper() or c in 'mwMW&' else 4.5 if c in 'ilIjt. ' else 8 for c in label) + 28
+        out += [f'<rect x="{x}" y="208" width="{w:.0f}" height="32" rx="16" fill="none" stroke="rgba(148,163,184,0.4)"/>',
+                f'<text x="{x+14}" y="229" font-family="{FONT}" font-size="15" fill="#cbd5e1">{label.replace("&", "&amp;")}</text>']
+        x += w + 10
+    out += [icon('shield', 58, 262, 16, '#4ade80'),
+     f'<text x="74" y="267" font-family="{FONT}" font-size="14" fill="#9ca3af">{footer}</text>', '</svg>']
+    (OUT/f'{slug}-card.svg').write_text('\n'.join(out))
+
+SKILL_CARDS = [  # slug, title, emoji (same as the site card), description lines, chips, safety line
+    ('crawl-me-maybe', 'Crawl Me Maybe', '🕷️',
+     ['Gets your site found by Google and makes its links look great on WhatsApp,', 'LinkedIn, Slack and X.'],
+     ['Meta tags', 'Link previews', 'Share image', 'JSON-LD', 'Sitemap', 'SPA tags'],
+     'Shows every title, description and share image before adding it.'),
+    ('appsolutely', 'Appsolutely', '📱',
+     ['Turns a website that fits a phone into one that feels like an app on it:', 'installable, thumb-friendly, and without endless scrolling.'],
+     ['Install', 'Tab bar', 'Less scrolling', 'Touch', 'Safe areas', 'Dark mode'],
+     'Proposes options before changing navigation or redesigning a screen.'),
+    ('ship-happens', 'Ship Happens', '🚀',
+     ['Everything besides the features that a real launch needs, checked against', 'what your app actually does.'],
+     ['Privacy', 'Account deletion', 'Headers', '404 & errors', 'Feedback', 'Monitoring'],
+     'Legal text is a draft for you to review, never legal advice.'),
+    ('mirror-mirror', 'Mirror Mirror', '🌐',
+     ['Makes your app feel native in a right-to-left language and in English,', 'with one codebase.'],
+     ['Direction', 'Logical CSS', 'Icons', 'Mixed text', 'Formatting', 'Switcher'],
+     'Proposes wording changes before touching your copy.'),
+    ('lockdown', 'Lockdown', '🔒',
+     ['Finds security holes and license traps, sorts them by effort and urgency,', 'and fixes them in a loop.'],
+     ['Dependencies', 'Secrets', 'Injection & XSS', 'Auth', 'Headers', 'Licenses'],
+     'Never prints secrets in full. Breaking changes wait for your yes.'),
+]
+for args in SKILL_CARDS:
+    skill_card(*args)
 print('ok')
